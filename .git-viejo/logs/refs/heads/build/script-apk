@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 c23b1cd89bad8e9f49c6ef17c925c055f34742ca benjamin-encina <be.encina@duocuc.cl> 1795814403 -0300	branch: Created from mobile/main
+c23b1cd89bad8e9f49c6ef17c925c055f34742ca 09c9e63e6949707b7a5b13b2124833f21966d7b4 Benjamín Encina <be.encina@duocuc.cl> 1795814900 -0300	branch: Reset to mobile/main
+09c9e63e6949707b7a5b13b2124833f21966d7b4 2ddbe0268d99e32bfb86d2a665f2b3876cf65c1a Benjamín Encina <be.encina@duocuc.cl> 1795814900 -0300	commit: build: script de APK firmado, cobertura ampliada y host del backend configurable

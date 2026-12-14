@@ -1,0 +1,65 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/Vania-Bustos-Fuentealba/CorpalivApp.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
+	vscode-merge-base = origin/master
+[branch "fix/restaurar-crud-oportunidades"]
+	vscode-merge-base = origin/master
+	remote = origin
+	merge = refs/heads/fix/restaurar-crud-oportunidades
+[branch "limpio/master"]
+	remote = origin
+	merge = refs/heads/master
+[branch "limpio/fix-restaurar-crud-oportunidades"]
+	remote = origin
+	merge = refs/heads/fix/restaurar-crud-oportunidades
+[remote "mobile"]
+	url = https://github.com/Vania-Bustos-Fuentealba/CorpalivMobile.git
+	fetch = +refs/heads/*:refs/remotes/mobile/*
+	tagOpt = --no-tags
+[push]
+	default = nothing
+[branch "feature/navegacion-menu"]
+	remote = mobile
+	merge = refs/heads/feature/navegacion-menu
+[branch "feature/registro-institucion"]
+	remote = mobile
+	merge = refs/heads/feature/registro-institucion
+[branch "feature/cuenta-administrador"]
+	remote = mobile
+	merge = refs/heads/feature/cuenta-administrador
+[branch "feature/login-microservicios"]
+	remote = mobile
+	merge = refs/heads/feature/login-microservicios
+[branch "feature/crud-oportunidades"]
+	remote = mobile
+	merge = refs/heads/feature/crud-oportunidades
+[branch "build/script-apk"]
+	remote = mobile
+	merge = refs/heads/build/script-apk
+[branch "test/unitarias-app"]
+	remote = mobile
+	merge = refs/heads/test/unitarias-app
+[branch "docs/readme"]
+	remote = mobile
+	merge = refs/heads/docs/readme
+	vscode-merge-base = mobile/main
+[branch "feature/inclusion-wikipedia"]
+	vscode-merge-base = mobile/docs/readme
+	remote = mobile
+	merge = refs/heads/feature/inclusion-wikipedia
+[branch "feature/drawer-solo-herramientas"]
+	remote = mobile
+	merge = refs/heads/feature/drawer-solo-herramientas
+[branch "main"]
+	remote = mobile
+	merge = refs/heads/main

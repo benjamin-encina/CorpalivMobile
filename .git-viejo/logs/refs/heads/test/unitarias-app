@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 09c9e63e6949707b7a5b13b2124833f21966d7b4 benjamin-encina <be.encina@duocuc.cl> 1795814510 -0300	branch: Created from mobile/main
+09c9e63e6949707b7a5b13b2124833f21966d7b4 8f926784ca6c9ccfcc5776c44b871d270f1690b2 Benjamín Encina <be.encina@duocuc.cl> 1795814964 -0300	branch: Reset to mobile/main
+8f926784ca6c9ccfcc5776c44b871d270f1690b2 cba63fb3c4622e4be270e042569ea7af9eab56ce Benjamín Encina <be.encina@duocuc.cl> 1795814964 -0300	commit: test: pruebas de utilidades, Markdown, sesión y usuario
+cba63fb3c4622e4be270e042569ea7af9eab56ce e04d9857d7fe5768e261837cd5106f87aa5eda89 Benjamín Encina <be.encina@duocuc.cl> 1795814965 -0300	commit: test: pruebas de modelos, clientes Retrofit y repositorios
+e04d9857d7fe5768e261837cd5106f87aa5eda89 24840760b2c5cc9adc5ac7afe37a0227c615610a Benjamín Encina <be.encina@duocuc.cl> 1795814965 -0300	commit: test: pruebas de navegación y ViewModels

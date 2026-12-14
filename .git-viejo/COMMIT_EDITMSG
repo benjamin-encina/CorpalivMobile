@@ -1,0 +1,8 @@
+feat: menú lateral solo con la sección Herramientas
+
+Inicio, Oportunidades e Institución se repetían en el menú lateral y en la
+barra inferior, que está siempre visible. El menú ahora muestra solo Mi
+perfil, Modo especial y Aprende sobre inclusión, que pasa a destinosFuncionales
+con su ícono. La barra inferior no cambia.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

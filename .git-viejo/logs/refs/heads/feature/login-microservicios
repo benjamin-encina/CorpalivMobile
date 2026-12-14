@@ -1,0 +1,2 @@
+0000000000000000000000000000000000000000 3c1c75a31b3a61253fc18799ddb403e179a92294 benjamin-encina <be.encina@duocuc.cl> 1795814210 -0300	branch: Created from mobile/main
+3c1c75a31b3a61253fc18799ddb403e179a92294 d61f874419b624a2acd9b6594b0bb456b9037b12 benjamin-encina <be.encina@duocuc.cl> 1795814210 -0300	commit: feat: login y sesión JWT con auth-service

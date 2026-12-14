@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 e64553ae6a4415b65117fbb4cedb63e9e157b4c7 Benjamín Encina <be.encina@duocuc.cl> 1797109176 -0300	branch: Created from HEAD
+e64553ae6a4415b65117fbb4cedb63e9e157b4c7 87005ca0875619f2c3e7f8fce6543473ce0c86c9 Benjamín Encina <be.encina@duocuc.cl> 1797109373 -0300	commit: feat: reemplazar JSONPlaceholder por artículos de Wikipedia sobre inclusión
+87005ca0875619f2c3e7f8fce6543473ce0c86c9 4756382ca6104d9043b88dc63207fe39cb687e75 Benjamín Encina <be.encina@duocuc.cl> 1797109698 -0300	commit: fix: carrera entre sincronizar y eliminar en el Dashboard
