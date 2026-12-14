@@ -44,10 +44,6 @@ Aporte por pull request en este repositorio (cada funcionalidad en su rama, revi
 | #12 | `test/unitarias-app` | Benjamín | Pruebas de utilidades, modelos, clientes Retrofit, repositorios, navegación y ViewModels |
 | #13–#14 | `docs/readme`, `docs/readme-v2` | Benjamín | README de entrega |
 
-> ⏳ **Pendiente del equipo** (solo ustedes pueden completarlo):
-> - Tablero de Trello (RNF-10): `PENDIENTE: pegar aquí la URL pública del tablero` (Vania).
-> - Capturas de la app, del APK firmado y del `.jks` (solo su ubicación) en `docs/capturas/` (Vania).
-> - Agregar a la tabla los PR que falten cuando se mergeen (capturas/Trello, release `v1.0`).
 
 ---
 
@@ -165,18 +161,9 @@ Comprueba que responde: `curl.exe http://localhost:8081/api/oportunidades`.
 <!-- ![apksigner](docs/capturas/04-apksigner.png) -->
 <!-- ![App en el emulador](docs/capturas/05-app-emulador.png) -->
 
-### 6.3 El `.jks` y el repositorio
-
-> ✍️ **Decisión del grupo.** Hoy `.gitignore` excluye `*.jks`, `*.keystore`, `*.p12`, `keystore.properties` y `/app/release/`, por lo que la clave y el APK **no** se suben.
-
-- **Opción A (recomendada): entregar aparte.** El `.jks` real y el APK se entregan por el canal del curso (no por GitHub) y este README solo muestra las capturas. La clave real nunca queda pública.
-- **Opción B: llave solo de entrega en el repositorio.** Si la pauta exige un `.jks` funcional dentro del repositorio, generar una clave **nueva y desechable** (no la real), por ejemplo `entrega/corpaliv-entrega.jks`, agregar al final de `.gitignore` la excepción `!entrega/corpaliv-entrega.jks` e indicar aquí su alias y contraseña. Cualquiera que clone el repositorio podrá firmar con ella, así que no debe usarse para publicar la app.
-
-`<Indicar aquí la opción elegida — completar a mano>`
-
 ---
 
-## 7. Detalle técnico
+## 6. Detalle técnico
 
 ### 🚀 Tecnologías y Herramientas
 
