@@ -139,7 +139,7 @@ Comprueba que responde: `curl.exe http://localhost:8081/api/oportunidades`.
 
 1. Clonar y abrir en Android Studio:
    ```powershell
-   git clone https://github.com/Vania-Bustos-Fuentealba/CorpalivMobile.git
+   git clone https://github.com/benjamin-encina/CorpalivMobile
    ```
    *File › Open* › carpeta `CorpalivMobile`, y esperar el *Gradle Sync* (crea `local.properties` con `sdk.dir`, ignorado por Git).
 2. Iniciar un **emulador** (Device Manager). La app apunta por defecto a `10.0.2.2`, que en el emulador es el
