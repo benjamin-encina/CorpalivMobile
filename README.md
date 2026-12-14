@@ -2,9 +2,9 @@
 
 > DSY1105 Desarrollo de Aplicaciones Móviles · Evaluación Parcial 4 · DuocUC
 
-- Repositorio de la app: <https://github.com/Vania-Bustos-Fuentealba/CorpalivMobile>
+- Repositorio de la app: <https://github.com/benjamin-encina/CorpalivMobile>
 - Repositorio del backend: <https://github.com/benjamin-encina/corpaliv-backend>
-- Historial anterior (oct–nov 2026, PR #1–#6): <https://github.com/Vania-Bustos-Fuentealba/CorpalivApp>
+
 
 **Contenido:** [1. Nombre del proyecto](#1-nombre-del-proyecto) · [2. Integrantes](#2-integrantes) · [3. Funcionalidades](#3-funcionalidades) · [4. Endpoints utilizados](#4-endpoints-utilizados) · [5. Pasos para ejecutar](#5-pasos-para-ejecutar)
 
